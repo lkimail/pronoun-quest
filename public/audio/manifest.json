@@ -1,0 +1,590 @@
+[
+  {
+    "text": "I",
+    "file": "en-000.wav"
+  },
+  {
+    "text": "my",
+    "file": "en-001.wav"
+  },
+  {
+    "text": "me",
+    "file": "en-002.wav"
+  },
+  {
+    "text": "mine",
+    "file": "en-003.wav"
+  },
+  {
+    "text": "you",
+    "file": "en-004.wav"
+  },
+  {
+    "text": "your",
+    "file": "en-005.wav"
+  },
+  {
+    "text": "yours",
+    "file": "en-006.wav"
+  },
+  {
+    "text": "he",
+    "file": "en-007.wav"
+  },
+  {
+    "text": "his",
+    "file": "en-008.wav"
+  },
+  {
+    "text": "him",
+    "file": "en-009.wav"
+  },
+  {
+    "text": "she",
+    "file": "en-010.wav"
+  },
+  {
+    "text": "her",
+    "file": "en-011.wav"
+  },
+  {
+    "text": "hers",
+    "file": "en-012.wav"
+  },
+  {
+    "text": "it",
+    "file": "en-013.wav"
+  },
+  {
+    "text": "its",
+    "file": "en-014.wav"
+  },
+  {
+    "text": "we",
+    "file": "en-015.wav"
+  },
+  {
+    "text": "our",
+    "file": "en-016.wav"
+  },
+  {
+    "text": "us",
+    "file": "en-017.wav"
+  },
+  {
+    "text": "ours",
+    "file": "en-018.wav"
+  },
+  {
+    "text": "they",
+    "file": "en-019.wav"
+  },
+  {
+    "text": "their",
+    "file": "en-020.wav"
+  },
+  {
+    "text": "them",
+    "file": "en-021.wav"
+  },
+  {
+    "text": "theirs",
+    "file": "en-022.wav"
+  },
+  {
+    "text": "I am a student.",
+    "file": "en-023.wav"
+  },
+  {
+    "text": "I like music.",
+    "file": "en-024.wav"
+  },
+  {
+    "text": "I can swim.",
+    "file": "en-025.wav"
+  },
+  {
+    "text": "I have a dog.",
+    "file": "en-026.wav"
+  },
+  {
+    "text": "This is my bag.",
+    "file": "en-027.wav"
+  },
+  {
+    "text": "my name is Seongwon.",
+    "file": "en-028.wav"
+  },
+  {
+    "text": "Look at my shoes.",
+    "file": "en-029.wav"
+  },
+  {
+    "text": "That is my desk.",
+    "file": "en-030.wav"
+  },
+  {
+    "text": "Please help me.",
+    "file": "en-031.wav"
+  },
+  {
+    "text": "She likes me.",
+    "file": "en-032.wav"
+  },
+  {
+    "text": "Come with me.",
+    "file": "en-033.wav"
+  },
+  {
+    "text": "He is looking at me.",
+    "file": "en-034.wav"
+  },
+  {
+    "text": "This bag is mine.",
+    "file": "en-035.wav"
+  },
+  {
+    "text": "That bike is mine.",
+    "file": "en-036.wav"
+  },
+  {
+    "text": "The red hat is mine.",
+    "file": "en-037.wav"
+  },
+  {
+    "text": "These shoes are mine.",
+    "file": "en-038.wav"
+  },
+  {
+    "text": "you are kind.",
+    "file": "en-039.wav"
+  },
+  {
+    "text": "you look happy.",
+    "file": "en-040.wav"
+  },
+  {
+    "text": "you can do it.",
+    "file": "en-041.wav"
+  },
+  {
+    "text": "you have a nice smile.",
+    "file": "en-042.wav"
+  },
+  {
+    "text": "Is this your book?",
+    "file": "en-043.wav"
+  },
+  {
+    "text": "I like your hat.",
+    "file": "en-044.wav"
+  },
+  {
+    "text": "What is your name?",
+    "file": "en-045.wav"
+  },
+  {
+    "text": "This is your seat.",
+    "file": "en-046.wav"
+  },
+  {
+    "text": "I like you.",
+    "file": "en-047.wav"
+  },
+  {
+    "text": "We can help you.",
+    "file": "en-048.wav"
+  },
+  {
+    "text": "This gift is for you.",
+    "file": "en-049.wav"
+  },
+  {
+    "text": "I will call you.",
+    "file": "en-050.wav"
+  },
+  {
+    "text": "This book is yours.",
+    "file": "en-051.wav"
+  },
+  {
+    "text": "The blue pen is yours.",
+    "file": "en-052.wav"
+  },
+  {
+    "text": "That seat is yours.",
+    "file": "en-053.wav"
+  },
+  {
+    "text": "These gloves are yours.",
+    "file": "en-054.wav"
+  },
+  {
+    "text": "he is my friend.",
+    "file": "en-055.wav"
+  },
+  {
+    "text": "he plays soccer.",
+    "file": "en-056.wav"
+  },
+  {
+    "text": "he has a cat.",
+    "file": "en-057.wav"
+  },
+  {
+    "text": "he can cook.",
+    "file": "en-058.wav"
+  },
+  {
+    "text": "This is his bike.",
+    "file": "en-059.wav"
+  },
+  {
+    "text": "his name is Tom.",
+    "file": "en-060.wav"
+  },
+  {
+    "text": "I like his story.",
+    "file": "en-061.wav"
+  },
+  {
+    "text": "Look at his drawing.",
+    "file": "en-062.wav"
+  },
+  {
+    "text": "I know him.",
+    "file": "en-063.wav"
+  },
+  {
+    "text": "She is talking to him.",
+    "file": "en-064.wav"
+  },
+  {
+    "text": "We can see him.",
+    "file": "en-065.wav"
+  },
+  {
+    "text": "This gift is for him.",
+    "file": "en-066.wav"
+  },
+  {
+    "text": "This bike is his.",
+    "file": "en-067.wav"
+  },
+  {
+    "text": "That cap is his.",
+    "file": "en-068.wav"
+  },
+  {
+    "text": "The green bag is his.",
+    "file": "en-069.wav"
+  },
+  {
+    "text": "These books are his.",
+    "file": "en-070.wav"
+  },
+  {
+    "text": "she is a singer.",
+    "file": "en-071.wav"
+  },
+  {
+    "text": "she likes apples.",
+    "file": "en-072.wav"
+  },
+  {
+    "text": "she can dance.",
+    "file": "en-073.wav"
+  },
+  {
+    "text": "she has a rabbit.",
+    "file": "en-074.wav"
+  },
+  {
+    "text": "That is her hat.",
+    "file": "en-075.wav"
+  },
+  {
+    "text": "her name is Jane.",
+    "file": "en-076.wav"
+  },
+  {
+    "text": "I like her song.",
+    "file": "en-077.wav"
+  },
+  {
+    "text": "These are her shoes.",
+    "file": "en-078.wav"
+  },
+  {
+    "text": "We can see her.",
+    "file": "en-079.wav"
+  },
+  {
+    "text": "I know her.",
+    "file": "en-080.wav"
+  },
+  {
+    "text": "Please help her.",
+    "file": "en-081.wav"
+  },
+  {
+    "text": "This letter is for her.",
+    "file": "en-082.wav"
+  },
+  {
+    "text": "That hat is hers.",
+    "file": "en-083.wav"
+  },
+  {
+    "text": "This notebook is hers.",
+    "file": "en-084.wav"
+  },
+  {
+    "text": "The yellow bag is hers.",
+    "file": "en-085.wav"
+  },
+  {
+    "text": "These pencils are hers.",
+    "file": "en-086.wav"
+  },
+  {
+    "text": "it is a robot.",
+    "file": "en-087.wav"
+  },
+  {
+    "text": "it looks new.",
+    "file": "en-088.wav"
+  },
+  {
+    "text": "it has four wheels.",
+    "file": "en-089.wav"
+  },
+  {
+    "text": "it can move fast.",
+    "file": "en-090.wav"
+  },
+  {
+    "text": "Look at its wheels.",
+    "file": "en-091.wav"
+  },
+  {
+    "text": "its color is blue.",
+    "file": "en-092.wav"
+  },
+  {
+    "text": "I can see its screen.",
+    "file": "en-093.wav"
+  },
+  {
+    "text": "its name is Robo.",
+    "file": "en-094.wav"
+  },
+  {
+    "text": "I can fix it.",
+    "file": "en-095.wav"
+  },
+  {
+    "text": "Look at it.",
+    "file": "en-096.wav"
+  },
+  {
+    "text": "We can move it.",
+    "file": "en-097.wav"
+  },
+  {
+    "text": "Please bring it.",
+    "file": "en-098.wav"
+  },
+  {
+    "text": "we are a team.",
+    "file": "en-099.wav"
+  },
+  {
+    "text": "we like English.",
+    "file": "en-100.wav"
+  },
+  {
+    "text": "we can help.",
+    "file": "en-101.wav"
+  },
+  {
+    "text": "we have a plan.",
+    "file": "en-102.wav"
+  },
+  {
+    "text": "This is our room.",
+    "file": "en-103.wav"
+  },
+  {
+    "text": "our teacher is kind.",
+    "file": "en-104.wav"
+  },
+  {
+    "text": "Look at our garden.",
+    "file": "en-105.wav"
+  },
+  {
+    "text": "That is our school.",
+    "file": "en-106.wav"
+  },
+  {
+    "text": "Please join us.",
+    "file": "en-107.wav"
+  },
+  {
+    "text": "She knows us.",
+    "file": "en-108.wav"
+  },
+  {
+    "text": "This cake is for us.",
+    "file": "en-109.wav"
+  },
+  {
+    "text": "Come with us.",
+    "file": "en-110.wav"
+  },
+  {
+    "text": "This room is ours.",
+    "file": "en-111.wav"
+  },
+  {
+    "text": "That tent is ours.",
+    "file": "en-112.wav"
+  },
+  {
+    "text": "The big table is ours.",
+    "file": "en-113.wav"
+  },
+  {
+    "text": "These balls are ours.",
+    "file": "en-114.wav"
+  },
+  {
+    "text": "you are great players.",
+    "file": "en-115.wav"
+  },
+  {
+    "text": "you can work together.",
+    "file": "en-116.wav"
+  },
+  {
+    "text": "you look excited.",
+    "file": "en-117.wav"
+  },
+  {
+    "text": "you have good ideas.",
+    "file": "en-118.wav"
+  },
+  {
+    "text": "These are your seats.",
+    "file": "en-119.wav"
+  },
+  {
+    "text": "your team is strong.",
+    "file": "en-120.wav"
+  },
+  {
+    "text": "I like your project.",
+    "file": "en-121.wav"
+  },
+  {
+    "text": "Where is your classroom?",
+    "file": "en-122.wav"
+  },
+  {
+    "text": "We will help you.",
+    "file": "en-123.wav"
+  },
+  {
+    "text": "I can hear you.",
+    "file": "en-124.wav"
+  },
+  {
+    "text": "These gifts are for you.",
+    "file": "en-125.wav"
+  },
+  {
+    "text": "We want to meet you.",
+    "file": "en-126.wav"
+  },
+  {
+    "text": "These seats are yours.",
+    "file": "en-127.wav"
+  },
+  {
+    "text": "Those bags are yours.",
+    "file": "en-128.wav"
+  },
+  {
+    "text": "This project is yours.",
+    "file": "en-129.wav"
+  },
+  {
+    "text": "The red balls are yours.",
+    "file": "en-130.wav"
+  },
+  {
+    "text": "they are my friends.",
+    "file": "en-131.wav"
+  },
+  {
+    "text": "they play tennis.",
+    "file": "en-132.wav"
+  },
+  {
+    "text": "they can sing.",
+    "file": "en-133.wav"
+  },
+  {
+    "text": "they have a dog.",
+    "file": "en-134.wav"
+  },
+  {
+    "text": "These are their shoes.",
+    "file": "en-135.wav"
+  },
+  {
+    "text": "This is their house.",
+    "file": "en-136.wav"
+  },
+  {
+    "text": "their teacher is here.",
+    "file": "en-137.wav"
+  },
+  {
+    "text": "I like their idea.",
+    "file": "en-138.wav"
+  },
+  {
+    "text": "I know them.",
+    "file": "en-139.wav"
+  },
+  {
+    "text": "Please help them.",
+    "file": "en-140.wav"
+  },
+  {
+    "text": "We can hear them.",
+    "file": "en-141.wav"
+  },
+  {
+    "text": "This food is for them.",
+    "file": "en-142.wav"
+  },
+  {
+    "text": "These shoes are theirs.",
+    "file": "en-143.wav"
+  },
+  {
+    "text": "This house is theirs.",
+    "file": "en-144.wav"
+  },
+  {
+    "text": "Those bikes are theirs.",
+    "file": "en-145.wav"
+  },
+  {
+    "text": "The blue tent is theirs.",
+    "file": "en-146.wav"
+  }
+]
