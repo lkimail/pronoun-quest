@@ -1,0 +1,16 @@
+export const cases=[{name:'주격',meaning:'~은/는',color:'#3B82F6',tip:'문장에서 행동하는 주인공이에요.',icon:'user'},{name:'소유격',meaning:'~의',color:'#A855F7',tip:'누구의 것인지 나타내며, 뒤에 명사가 와요.',icon:'key'},{name:'목적격',meaning:'~을/를',color:'#F97316',tip:'동사나 전치사 뒤에서 행동의 대상을 나타내요.',icon:'target'},{name:'소유대명사',meaning:'~의 것',color:'#10B981',tip:'소유격 + 명사를 대신해요. 뒤에 명사를 붙이지 않아요.',icon:'gem'}];
+export const groups=[
+ {id:'i',label:'나',person:'단수 · 1인칭',forms:['I','my','me','mine'],ko:['나는','나의','나를','나의 것'],sentences:['___ am ready.','This is ___ bag.','Please help ___.','This bag is ___.'],translations:['나는 준비됐어.','이것은 나의 가방이야.','나를 도와줘.','이 가방은 나의 것이야.']},
+ {id:'you-s',label:'너',person:'단수 · 2인칭',forms:['you','your','you','yours'],ko:['너는','너의','너를','너의 것'],sentences:['___ are kind.','Is this ___ book?','I like ___.','This book is ___.'],translations:['너는 친절해.','이것은 너의 책이니?','나는 너를 좋아해.','이 책은 너의 것이야.']},
+ {id:'he',label:'그',person:'단수 · 3인칭 남성',forms:['he','his','him','his'],ko:['그는','그의','그를','그의 것'],sentences:['___ is my friend.','This is ___ bike.','I know ___.','This bike is ___.'],translations:['그는 나의 친구야.','이것은 그의 자전거야.','나는 그를 알아.','이 자전거는 그의 것이야.']},
+ {id:'she',label:'그녀',person:'단수 · 3인칭 여성',forms:['she','her','her','hers'],ko:['그녀는','그녀의','그녀를','그녀의 것'],sentences:['___ is a singer.','That is ___ hat.','We can see ___.','That hat is ___.'],translations:['그녀는 가수야.','저것은 그녀의 모자야.','우리는 그녀를 볼 수 있어.','저 모자는 그녀의 것이야.']},
+ {id:'it',label:'그것',person:'단수 · 3인칭 사물',forms:['it','its','it',null],ko:['그것은','그것의','그것을',null],sentences:['___ is a robot.','Look at ___ wheels.','I can fix ___.',null],translations:['그것은 로봇이야.','그것의 바퀴들을 봐.','나는 그것을 고칠 수 있어.',null]},
+ {id:'we',label:'우리',person:'복수 · 1인칭',forms:['we','our','us','ours'],ko:['우리는','우리의','우리를','우리의 것'],sentences:['___ are a team.','This is ___ room.','Please join ___.','This room is ___.'],translations:['우리는 한 팀이야.','이것은 우리의 방이야.','우리와 함께해 줘.','이 방은 우리의 것이야.']},
+ {id:'you-p',label:'너희들',person:'복수 · 2인칭',forms:['you','your','you','yours'],ko:['너희들은','너희들의','너희들을','너희들의 것'],sentences:['___ are great players.','These are ___ seats.','We will help ___.','These seats are ___.'],translations:['너희들은 멋진 선수들이야.','이것들은 너희들의 자리야.','우리는 너희들을 도와줄 거야.','이 자리들은 너희들의 것이야.']},
+ {id:'they',label:'그들',person:'복수 · 3인칭',forms:['they','their','them','theirs'],ko:['그들은','그들의','그들을','그들의 것'],sentences:['___ are happy.','These are ___ shoes.','I can hear ___.','These shoes are ___.'],translations:['그들은 행복해.','이것들은 그들의 신발이야.','나는 그들의 소리를 들을 수 있어.','이 신발들은 그들의 것이야.']}
+];
+export const items=groups.flatMap(g=>g.forms.flatMap((word,c)=>word?[{id:`${g.id}-${c}`,group:g.id,word,c,ko:g.ko[c],sentence:g.sentences[c],translation:g.translations[c]}]:[]));
+export const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+export const normalized=s=>s.trim().toLowerCase().replace(/\s+/g,' ');
+export function choicesFor(item){return shuffle([item.word,...shuffle([...new Set(items.map(i=>i.word.toLowerCase()))].filter(w=>w!==item.word.toLowerCase())).slice(0,3)])}
+export function assess(record,correct,now=Date.now()){const r={attempts:0,correct:0,streak:0,due:0,...record};r.attempts++;r.correct+=Number(correct);r.streak=correct?r.streak+1:0;r.due=now+(correct?[1,3,7,14,30][Math.min(r.streak-1,4)]*86400000:5*60000);return r}
